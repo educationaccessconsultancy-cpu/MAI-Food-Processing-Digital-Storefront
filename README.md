@@ -1,2 +1,2 @@
-# MAJ-Food-Processing-Digital-Storefront
-Public Digital Storefront for MAI FOOD PROCESSING 
+# MJ-Food-Processing-Digital-Storefront
+Public Digital Storefront for MJ FOOD PROCESSING 
